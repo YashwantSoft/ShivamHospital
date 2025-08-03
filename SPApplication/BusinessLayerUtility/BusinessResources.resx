@@ -1,0 +1,538 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="Advice" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\master-advice.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Appointments" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\appointments.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="BACKGROUND_COLOUR" xml:space="preserve">
+    <value>#1C2A4F</value>
+  </data>
+  <data name="BillParticulars" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\master-bill-particulars.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="BTN_ADD" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="BTN_CLEAR" xml:space="preserve">
+    <value>&amp;Clear</value>
+  </data>
+  <data name="BTN_DELETE" xml:space="preserve">
+    <value>&amp;Delete</value>
+  </data>
+  <data name="BTN_EXIT" xml:space="preserve">
+    <value>E&amp;xit</value>
+  </data>
+  <data name="BTN_PLUS" xml:space="preserve">
+    <value>+</value>
+  </data>
+  <data name="BTN_REPORT" xml:space="preserve">
+    <value>&amp;Report</value>
+  </data>
+  <data name="BTN_SAVE" xml:space="preserve">
+    <value>&amp;Save</value>
+  </data>
+  <data name="BTN_VIEW" xml:space="preserve">
+    <value>&amp;View</value>
+  </data>
+  <data name="ChiefComplaints" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\master-complaints.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ClinicInfo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\master-clinic-info.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ClinicProLogo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\ClinicProLogo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="DATEFORMAT_DDMMYYYY" xml:space="preserve">
+    <value>dd/MM/yyyy</value>
+  </data>
+  <data name="DATEFORMAT_MMDDYYYY" xml:space="preserve">
+    <value>MM/dd/yyyy</value>
+  </data>
+  <data name="Diagnosis" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\master-diagnosis.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Exit" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\exit.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Expenses" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\expenses.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ExpensesHeads" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\expenses-heads.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FONT_NAME" xml:space="preserve">
+    <value>Calibri</value>
+  </data>
+  <data name="FORE_COLOUR" xml:space="preserve">
+    <value>#FFFFFF</value>
+  </data>
+  <data name="Investigation" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\master-investigation.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="LBL_DATE" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="LBL_HEADER_ADDUSER" xml:space="preserve">
+    <value>Users</value>
+  </data>
+  <data name="LBL_HEADER_APPOINTMENTS" xml:space="preserve">
+    <value>Appointments</value>
+  </data>
+  <data name="LBL_HEADER_CHANGEPASSWORD" xml:space="preserve">
+    <value>Change Password</value>
+  </data>
+  <data name="LBL_HEADER_EMAILCREDENTIALS" xml:space="preserve">
+    <value>Email Credentials</value>
+  </data>
+  <data name="LBL_HEADER_EXPENSES" xml:space="preserve">
+    <value>Expenses</value>
+  </data>
+  <data name="LBL_HEADER_EXPENSESHEAD" xml:space="preserve">
+    <value>Expenses Head</value>
+  </data>
+  <data name="LBL_HEADER_EXPENSESREPORT" xml:space="preserve">
+    <value>Expenses Report</value>
+  </data>
+  <data name="LBL_HEADER_FEEPENDINGREPORT" xml:space="preserve">
+    <value>Fee Pending Report</value>
+  </data>
+  <data name="LBL_HEADER_HISTORYOFPRESENTSYMPTOMS" xml:space="preserve">
+    <value>History of Present Symptoms</value>
+  </data>
+  <data name="LBL_HEADER_HOSPITALMASTER" xml:space="preserve">
+    <value>Hospital Master</value>
+  </data>
+  <data name="LBL_HEADER_INVESTIGATION" xml:space="preserve">
+    <value>Investigation</value>
+  </data>
+  <data name="LBL_HEADER_LOGINWINDOW" xml:space="preserve">
+    <value>Login Window</value>
+  </data>
+  <data name="LBL_HEADER_MEDICINE" xml:space="preserve">
+    <value>Medicine</value>
+  </data>
+  <data name="LBL_HEADER_OPD" xml:space="preserve">
+    <value>OPD-Case Paper </value>
+  </data>
+  <data name="LBL_HEADER_PATIENTREGISTRATION" xml:space="preserve">
+    <value>Patient Registration</value>
+  </data>
+  <data name="LBL_HEADER_PAYMENT" xml:space="preserve">
+    <value>Payment</value>
+  </data>
+  <data name="LBL_HEADER_PERSONALHISTORY" xml:space="preserve">
+    <value>Personal History</value>
+  </data>
+  <data name="LBL_HEADER_PRESCRIPTION" xml:space="preserve">
+    <value>Prescription</value>
+  </data>
+  <data name="LBL_HEADER_PROFITANDREPORT" xml:space="preserve">
+    <value>Profit and Loss</value>
+  </data>
+  <data name="LBL_HEADER_RECEIPT" xml:space="preserve">
+    <value>Receipt</value>
+  </data>
+  <data name="LBL_HEADER_REPORTLIST" xml:space="preserve">
+    <value>Reports</value>
+  </data>
+  <data name="LBL_HEADER_SETTINGSLIST" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="LBL_PAYMENT_MODE" xml:space="preserve">
+    <value>Payment Mode</value>
+  </data>
+  <data name="Masters" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\masters.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Medicines" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\medicines.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Opd" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\opd.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Patients" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\patients.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Payment" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Payment.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Reports" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\reports.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Settings" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Settings.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Transaction" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Transaction.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Treatments" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\treatments.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Users" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\users.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="SampleImage" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\SampleImage.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="BTN_BILL" xml:space="preserve">
+    <value>&amp;Bill</value>
+  </data>
+  <data name="BTN_HISTORY" xml:space="preserve">
+    <value>&amp;History</value>
+  </data>
+  <data name="BTN_NEXTAPPOINTMENT" xml:space="preserve">
+    <value>Next Apt.</value>
+  </data>
+  <data name="BTN_PAYMENT" xml:space="preserve">
+    <value>&amp;Payment</value>
+  </data>
+  <data name="BTN_RX" xml:space="preserve">
+    <value>Rx</value>
+  </data>
+  <data name="LBL_HEADER_ADVICE" xml:space="preserve">
+    <value>Advice</value>
+  </data>
+  <data name="LBL_HEADER_BACKUP" xml:space="preserve">
+    <value>Backup</value>
+  </data>
+  <data name="LBL_HEADER_BILLPARTICULARS" xml:space="preserve">
+    <value>Bill Particulars</value>
+  </data>
+  <data name="LBL_HEADER_CHIEFCOMPLAINTS" xml:space="preserve">
+    <value>Chief Complaints</value>
+  </data>
+  <data name="LBL_HEADER_CLINICALDIAGNOSIS" xml:space="preserve">
+    <value>Clinical Diagnosis</value>
+  </data>
+  <data name="LBL_HEADER_CLINICINFO" xml:space="preserve">
+    <value>Clinic Information</value>
+  </data>
+  <data name="BTN_BROWSE" xml:space="preserve">
+    <value>&amp;Browse</value>
+  </data>
+  <data name="BTN_MINUS" xml:space="preserve">
+    <value>-</value>
+  </data>
+  <data name="LBL_HEADER_BILL" xml:space="preserve">
+    <value>Bill</value>
+  </data>
+  <data name="LBL_HEADER_EXAMINATIONREPORTS" xml:space="preserve">
+    <value>Examination, X-Ray, Images, and Reports</value>
+  </data>
+  <data name="LBL_HEADER_BILLSREPORT" xml:space="preserve">
+    <value>Bills Report</value>
+  </data>
+  <data name="LBL_HEADER_PATIENTHISTORY" xml:space="preserve">
+    <value>Patient's History</value>
+  </data>
+  <data name="LBL_HEADER_PATIENTBILLPAYMENTREPORT" xml:space="preserve">
+    <value>Patient's Bills and Payment Report</value>
+  </data>
+  <data name="LBL_CONTACTDETAILS" xml:space="preserve">
+    <value>Mobile-9822837797</value>
+  </data>
+  <data name="LBL_COPYRIGHTS" xml:space="preserve">
+    <value>Copyright @ 2020. 2dk Apps, Pune</value>
+  </data>
+  <data name="LBL_HELP" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="LBL_HELPLINK" xml:space="preserve">
+    <value>http://2dkapps.com/</value>
+  </data>
+  <data name="LBL_VERSION" xml:space="preserve">
+    <value>Version 8.0.12</value>
+  </data>
+  <data name="BasicDetails" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\BasicDetails.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Certificate" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Certificate.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="CurrentMedications" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\CurrentMedications.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="DownloadReport" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\DownloadReport.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Email" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Email.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Examination" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Examination.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Followup" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Followup.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="GeneralExamination" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\GeneralExamination.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Investigation1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Investigation.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="IPD" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\IPD.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="MedicalHistory" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\MedicalHistory.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="PersonalHistory" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\PersonalHistory.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Prescription" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Prescription.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="LBL_HEADER_IPD_REGISTRATION" xml:space="preserve">
+    <value>Patient IPD Information</value>
+  </data>
+  <data name="Discharge" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Discharge.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="HistoryPatient" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\HistoryPatient.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="IPD_Admission" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\IPD_Admission.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Mediclaim" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Mediclaim.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="MedicoLegal" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\MedicoLegal.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="OBGYHistory" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\OBGYHistory.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="WardChange" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\WardChange.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="LBL_HEADER_CURRENTMEDICATIONS" xml:space="preserve">
+    <value>Current Medications</value>
+  </data>
+  <data name="LBL_HEADER_MENSTRUALHISTORY" xml:space="preserve">
+    <value>Menstrual History</value>
+  </data>
+  <data name="LBL_HEADER_MENSTRUALHISTORYMASTER" xml:space="preserve">
+    <value>Menstrual History Master</value>
+  </data>
+  <data name="LBL_HEADER_OBSTESTRICHISTORY" xml:space="preserve">
+    <value>Obstetric History</value>
+  </data>
+  <data name="LBL_HEADER_PHYSICALEXAMINATION" xml:space="preserve">
+    <value>Physical Examination</value>
+  </data>
+  <data name="LBL_HEADER_ALL" xml:space="preserve">
+    <value>Patient's Complaints, Diagnosis, Investigations, Advice and Physical Examination</value>
+  </data>
+  <data name="LBL_HEADER_PATIENTFOLLOWUP" xml:space="preserve">
+    <value>Patient's Follow Up</value>
+  </data>
+  <data name="SNHICO" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\SNHICO.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="BTN_INVREPORT" xml:space="preserve">
+    <value>Inv.Rep.</value>
+  </data>
+  <data name="LBL_HEADER_PREVIOUSHISTORY" xml:space="preserve">
+    <value>Previous History</value>
+  </data>
+  <data name="LBL_HEADER_REMARKS" xml:space="preserve">
+    <value>Remarks</value>
+  </data>
+  <data name="BTN_IPD" xml:space="preserve">
+    <value>IPD</value>
+  </data>
+  <data name="LBL_HEADER_PATIENTOPDREPORT" xml:space="preserve">
+    <value>OPD Patient Report</value>
+  </data>
+  <data name="LBL_HEADER_PROCEDUREMASTER" xml:space="preserve">
+    <value>Procedure Master</value>
+  </data>
+  <data name="BTN_REGISTER" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="ABORTION_REGISTER" xml:space="preserve">
+    <value>Abortion Register</value>
+  </data>
+  <data name="DELIVERY_REGISTER" xml:space="preserve">
+    <value>Delivery Register</value>
+  </data>
+  <data name="INDOOR_REGISTER" xml:space="preserve">
+    <value>Indoor Register</value>
+  </data>
+  <data name="MTP_REGISTER" xml:space="preserve">
+    <value>MTP Register</value>
+  </data>
+  <data name="BTN_INVESTIGATION" xml:space="preserve">
+    <value>Investigation</value>
+  </data>
+  <data name="BTN_INVESTIGATIONDONE" xml:space="preserve">
+    <value>Investigation Done</value>
+  </data>
+  <data name="LBL_HEADER_IPDINVESTIGATION" xml:space="preserve">
+    <value>IPD Investigation</value>
+  </data>
+  <data name="Bill" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Bill.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="LBL_HEADER_IPDCERTIFICATEDISCHARGE" xml:space="preserve">
+    <value>IPD Certificate or Discharge Card</value>
+  </data>
+  <data name="LBL_REPORT_PATIENTREGISTERREPORT" xml:space="preserve">
+    <value>Patient Register Report</value>
+  </data>
+  <data name="DATEFORMAT_DDMMMYYYY" xml:space="preserve">
+    <value>dd-MMM-yyyy</value>
+  </data>
+  <data name="LBL_HEADER_IPDFOLLOWUP" xml:space="preserve">
+    <value>IPD Follow Up</value>
+  </data>
+  <data name="Register" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Register.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="MenstrualHistory" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\MenstrualHistory.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="PreviousHistory" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\PreviousHistory.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Procedure" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Procedure.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Remarks" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Remarks.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="IPDCasePaper" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\IPDCasePaper.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="LBL_HEADER_IPDCASEPAPER" xml:space="preserve">
+    <value>IPD Case Paper</value>
+  </data>
+  <data name="OPDCasePaper" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\OPDCasePaper.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ClientLogo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\NewLogo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>

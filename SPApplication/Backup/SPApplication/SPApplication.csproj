@@ -1,0 +1,791 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C0707D82-6ACB-4A24-9A18-C0B6869D97C3}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SPApplication</RootNamespace>
+    <AssemblyName>SPApplication</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.Framework, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c" />
+    <Reference Include="Office, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c" />
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Authentication\ChangePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Authentication\ChangePassword.designer.cs">
+      <DependentUpon>ChangePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Authentication\LoginWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Authentication\LoginWindow.designer.cs">
+      <DependentUpon>LoginWindow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Comman\Bill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Comman\Bill.Designer.cs">
+      <DependentUpon>Bill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Comman\OPDAll.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Comman\OPDAll.designer.cs">
+      <DependentUpon>OPDAll.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Expenses\Expenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expenses\Expenses.Designer.cs">
+      <DependentUpon>Expenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\AdviceMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\AdviceMaster.Designer.cs">
+      <DependentUpon>AdviceMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\BillParticulars.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\BillParticulars.Designer.cs">
+      <DependentUpon>BillParticulars.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Comman\Patient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Comman\Patient.Designer.cs">
+      <DependentUpon>Patient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Comman\PatientInformation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Comman\PatientInformation.Designer.cs">
+      <DependentUpon>PatientInformation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Treatment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Treatment.designer.cs">
+      <DependentUpon>Treatment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\ClinicalDiagnosis.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\ClinicalDiagnosis.designer.cs">
+      <DependentUpon>ClinicalDiagnosis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\DoctorMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\DoctorMaster.Designer.cs">
+      <DependentUpon>DoctorMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\ExpencesHead.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\ExpencesHead.designer.cs">
+      <DependentUpon>ExpencesHead.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Investigation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Investigation.designer.cs">
+      <DependentUpon>Investigation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\StaffMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\StaffMaster.designer.cs">
+      <DependentUpon>StaffMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\TreatmentAdd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\TreatmentAdd.Designer.cs">
+      <DependentUpon>TreatmentAdd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OPD\DoctorDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OPD\DoctorDashboard.Designer.cs">
+      <DependentUpon>DoctorDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FeePendingReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\FeePendingReport.Designer.cs">
+      <DependentUpon>FeePendingReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\SystemInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\SystemInfo.Designer.cs">
+      <DependentUpon>SystemInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Dashboard.designer.cs">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Medicine.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Medicine.designer.cs">
+      <DependentUpon>Medicine.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Comman\MedicolegalRecord.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Comman\MedicolegalRecord.Designer.cs">
+      <DependentUpon>MedicolegalRecord.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OPD\Appointment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OPD\Appointment.Designer.cs">
+      <DependentUpon>Appointment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ListForms\SettingsList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ListForms\SettingsList.designer.cs">
+      <DependentUpon>SettingsList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OPD\OPD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OPD\OPD.designer.cs">
+      <DependentUpon>OPD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Comman\Prescription.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Comman\Prescription.designer.cs">
+      <DependentUpon>Prescription.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Authentication\ChangePassword.resx">
+      <DependentUpon>ChangePassword.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Authentication\LoginWindow.resx">
+      <DependentUpon>LoginWindow.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Comman\Bill.resx">
+      <DependentUpon>Bill.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Comman\OPDAll.resx">
+      <DependentUpon>OPDAll.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\Expenses.resx">
+      <DependentUpon>Expenses.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\AdviceMaster.resx">
+      <DependentUpon>AdviceMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\BillParticulars.resx">
+      <DependentUpon>BillParticulars.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Comman\Patient.resx">
+      <DependentUpon>Patient.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Comman\PatientInformation.resx">
+      <DependentUpon>PatientInformation.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Treatment.resx">
+      <DependentUpon>Treatment.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\ClinicalDiagnosis.resx">
+      <DependentUpon>ClinicalDiagnosis.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\DoctorMaster.resx">
+      <DependentUpon>DoctorMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\ExpencesHead.resx">
+      <DependentUpon>ExpencesHead.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Investigation.resx">
+      <DependentUpon>Investigation.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\StaffMaster.resx">
+      <DependentUpon>StaffMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\TreatmentAdd.resx">
+      <DependentUpon>TreatmentAdd.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OPD\DoctorDashboard.resx">
+      <DependentUpon>DoctorDashboard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FeePendingReport.resx">
+      <DependentUpon>FeePendingReport.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\SystemInfo.resx">
+      <DependentUpon>SystemInfo.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Dashboard.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Medicine.resx">
+      <DependentUpon>Medicine.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Comman\MedicolegalRecord.resx">
+      <DependentUpon>MedicolegalRecord.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListForms\SettingsList.resx">
+      <DependentUpon>SettingsList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OPD\Appointment.resx">
+      <DependentUpon>Appointment.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OPD\OPD.resx">
+      <DependentUpon>OPD.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Comman\Prescription.resx">
+      <DependentUpon>Prescription.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListForms\ReportList.resx">
+      <DependentUpon>ReportList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FeeCollectionReport.resx">
+      <DependentUpon>FeeCollectionReport.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BirthdayAndAniversaryReport.resx">
+      <DependentUpon>BirthdayAndAniversaryReport.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExpensesReport.resx">
+      <DependentUpon>ExpensesReport.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ProfitLossReport.resx">
+      <DependentUpon>ProfitLossReport.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ProvisionalDiagnosisReport.resx">
+      <DependentUpon>ProvisionalDiagnosisReport.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListForms\EmailCredentials.resx">
+      <DependentUpon>EmailCredentials.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\MasterView.resx">
+      <DependentUpon>MasterView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\TransactionView.resx">
+      <DependentUpon>TransactionView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="App.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="ListForms\ReportList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ListForms\ReportList.designer.cs">
+      <DependentUpon>ReportList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FeeCollectionReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\FeeCollectionReport.Designer.cs">
+      <DependentUpon>FeeCollectionReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\BirthdayAndAniversaryReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\BirthdayAndAniversaryReport.designer.cs">
+      <DependentUpon>BirthdayAndAniversaryReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ExpensesReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ExpensesReport.Designer.cs">
+      <DependentUpon>ExpensesReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ProfitLossReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ProfitLossReport.Designer.cs">
+      <DependentUpon>ProfitLossReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ProvisionalDiagnosisReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ProvisionalDiagnosisReport.designer.cs">
+      <DependentUpon>ProvisionalDiagnosisReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ListForms\EmailCredentials.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ListForms\EmailCredentials.designer.cs">
+      <DependentUpon>EmailCredentials.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\MasterView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\MasterView.Designer.cs">
+      <DependentUpon>MasterView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\TransactionView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\TransactionView.Designer.cs">
+      <DependentUpon>TransactionView.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChangePassword.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ClearBlue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ExitBlue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChangePassword.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Login.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LoginBlue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SaveBlue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DeleteBlue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Next.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Report.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RegisterNow.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ReportsDashboard.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChangePasswordDashboard.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AddMedicine.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Settings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Backup.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Exit.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Information.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MedicalHistory.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LocalExamination.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Investigation.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Prescription.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Print.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BasicInformation.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CurrentMedication.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Certificate.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GeneralExamination.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PersonalHistory.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\FollowUp.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Email.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GeneralExamination.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GeneralExamination1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Investigation.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CurrentMedications.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MedicalHistory.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Registration.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Examination.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Email.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\followupLatest.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MedicalCases.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Master thesis icon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Print1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gynac.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OPDRegister.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IPDRegistration.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AddMedicine.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AddDoctor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SettingsButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ReportsButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Designed by.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BackupButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ExitButton.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EHospital.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AddUser.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\EHospital1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChangePassword1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PersonalHistory.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Prescription1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ProgressNotes.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DischargeCard.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TPRChart.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MedicineChart.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ICUChart.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OrderSheet.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DownloadReports.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Provisional Diagnosis.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TPRChart1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PersonalHistory1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Procedure.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Procedure1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Procedure2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PersonalHistory2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PatientRegistration.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PatientRegistration1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PatientRegistration2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PR.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CurrentMedications1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PatientRegistration3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PatientRegistration4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PatientRegistration5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PatientRegistration6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dsfsdfsdfdsfsd.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jnjh.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\117842-matte-blue-and-white-square-icon-signs-prescription1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Untitled.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Doc-Pt-Icon_smushed1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bank_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images %283%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dsfsdfsdf.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG-20160924-WA0001.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MyLogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\6676.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\he.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\he1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\anonymous_lock_256.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gear_256.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BusinessLayerUtility\BusinessLayerUtility.csproj">
+      <Project>{660EC6B7-A113-4D80-9F94-A9F407317E3F}</Project>
+      <Name>BusinessLayerUtility</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Header.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Logo2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\point-of-sales.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ekdant 8 X 3 - 1 Qty. - Star.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exxx.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add_male_user_98364.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\index.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ert.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2dkLogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\NewNumberLogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hhhh.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dfgfgf.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tqqqh.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ClinicPro.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

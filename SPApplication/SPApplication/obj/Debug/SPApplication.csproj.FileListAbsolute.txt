@@ -1,0 +1,1171 @@
+D:\MDApps\SPApplication\SPApplication\obj\Debug\ResolveAssemblyReference.cache
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.FollowUp.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Form1.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Master.HospitalMaster.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Master.NewPatient.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.BasicDetailsFollowUp.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.Certificate.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.CurrentMedications.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.Examination.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.GeneralExamination.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.HistoryOfPresentSymptoms.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.Investigation.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.MedicalHistory.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.PatientRegistration.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.PersonalHistory.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\MDApps\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\MDApps\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\MDApps\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\MDApps\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\MDApps\SPApplication\SPApplication\bin\Debug\Office.dll
+D:\MDApps\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\MDApps\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\MDApps\SPApplication\SPApplication\bin\Debug\Office.xml
+D:\MDApps\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\MDApps\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\bin\Debug\Office.dll
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\bin\Debug\Office.xml
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\ResolveAssemblyReference.cache
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.FollowUp.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Master.HospitalMaster.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Master.NewPatient.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.BasicDetailsFollowUp.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.Certificate.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.CurrentMedications.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.Examination.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.GeneralExamination.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.HistoryOfPresentSymptoms.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.Investigation.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.MedicalHistory.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.PatientRegistration.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.PersonalHistory.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\Yashwant\Projects\MDApps\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\ResolveAssemblyReference.cache
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.PatientInformation.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\BusinessLayerUtility.DischargeCard.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.NewPatientWindow.HistorySheet.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.IntravenousInfusionTherapy.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.NursesNotes.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalNotes.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPDForms.ProvisionalDiagnosis.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.TPRChart.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Registration.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.ProgressNotesIPD.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.HelthCard.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.CompanyMaster.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.DoctorMaster.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.StaffMaster.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Ward.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.FollowUp.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.HospitalMaster.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.OBGYHistory.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.MedicolegalRecord.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.OPD_Registration.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SEApplication.OPD_FollowUp.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SEApplication.Certificate.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SEApplication.CurrentMedications.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SEApplication.Examination.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SEApplication.GeneralExamination.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SEApplication.HistoryOfPresentSymptoms.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SEApplication.Investigation.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SEApplication.MedicalHistory.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SEApplication.PersonalHistory.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\Yashwant\Projects\Surya Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\ResolveAssemblyReference.cache
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.PatientInformation.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\BusinessLayerUtility.DischargeCard.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.NewPatientWindow.HistorySheet.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.IntravenousInfusionTherapy.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.NursesNotes.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalNotes.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPDForms.ProvisionalDiagnosis.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.TPRChart.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Registration.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_ProgressNotes.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.HelthCard.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.CompanyMaster.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.DoctorMaster.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.StaffMaster.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Ward.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.FollowUp.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.HospitalMaster.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.OBGYHistory.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.MedicolegalRecord.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.OPD_Registration.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SEApplication.OPD_FollowUp.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SEApplication.Certificate.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SEApplication.CurrentMedications.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SEApplication.Examination.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SEApplication.GeneralExamination.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SEApplication.HistoryOfPresentSymptoms.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SEApplication.Investigation.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SEApplication.MedicalHistory.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SEApplication.PersonalHistory.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+D:\P\Surya Hospital\Project\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\P\Ekdant\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\P\Ekdant\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\P\Ekdant\Project\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\P\Ekdant\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\P\Ekdant\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\ResolveAssemblyReference.cache
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.InvestigationNew.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.InvestigationT.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.InvestigationTandtPlan.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.PatientInformation.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaintMaster.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.DoctorMaster.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ExpencesHead.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.InvestigationMaster.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.StaffMaster.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.MedicolegalRecord.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Treatment.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.OPD_Registration.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.BillCollectionReport.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\P\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\ResolveAssemblyReference.cache
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.InvestigationNew.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.InvestigationT.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.InvestigationTandtPlan.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.PatientInformation.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaintMaster.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.DoctorMaster.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ExpencesHead.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.InvestigationMaster.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.StaffMaster.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.MedicolegalRecord.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Treatment.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.OPD_Registration.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.BillCollectionReport.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+D:\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\ResolveAssemblyReference.cache
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.OPDAll.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.PatientInformation.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.DoctorMaster.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ExpencesHead.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.StaffMaster.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.MedicolegalRecord.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.OPD_Registration.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.BillCollectionReport.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\data\06-01-2018\Projects\Ekdant\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\ResolveAssemblyReference.cache
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.OPDAll.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.PatientInformation.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.DoctorMaster.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ExpencesHead.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.StaffMaster.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.DoctorDashboard.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.MedicolegalRecord.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.OPD_Registration.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Treatment.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.TreatmentAdd.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.SystemInfo.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\data\06-01-2018\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\Office.dll
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\ResolveAssemblyReference.cache
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.OPDAll.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.PatientInformation.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Treatment.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.DoctorMaster.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ExpencesHead.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.StaffMaster.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.TreatmentAdd.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.DoctorDashboard.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.SystemInfo.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.MedicolegalRecord.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.OPD_Registration.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+I:\Projects\31-07-2019\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\Office.dll
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\ResolveAssemblyReference.cache
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.OPDAll.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.PatientInformation.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Treatment.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.DoctorMaster.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ExpencesHead.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.StaffMaster.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.TreatmentAdd.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.DoctorDashboard.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.SystemInfo.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.MedicolegalRecord.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Master.OPD_Registration.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\Projects\Laxmi Clinic\Project\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\bin\Debug\Office.dll
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\bin\Debug\Office.xml
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.csprojResolveAssemblyReference.cache
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.OPDAll.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.PatientInformation.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Treatment.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Master.DoctorMaster.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.ExpencesHead.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Master.StaffMaster.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Master.TreatmentAdd.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.DoctorDashboard.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Report.SystemInfo.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.MedicolegalRecord.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Master.OPD_Registration.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\STL\Convert 2012\Laxmi Clinic\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Office.dll
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Office.xml
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.csprojResolveAssemblyReference.cache
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.OPDAll.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.PatientInformation.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Treatment.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.DoctorMaster.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ExpencesHead.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.StaffMaster.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.TreatmentAdd.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.DoctorDashboard.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.SystemInfo.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientDetails.MedicolegalRecord.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.OPD_Registration.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SEApplication.Prescription.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.BirthdayAndAniversaryReport.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ProvisionalDiagnosisReport.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Settings.EmailCredentials.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\STL\bitbucket\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Treatment.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.User.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.DoctorDashboard.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.SystemInfo.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.cache
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.CoreCompileInputs.cache
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\MySql.Data.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\MySql.Web.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\Office.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\Google.Protobuf.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\BouncyCastle.Crypto.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\stdole.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\MySql.Data.xml
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\MySql.Web.xml
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\bin\Debug\Office.xml
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.csprojAssemblyReference.cache
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.CopyComplete
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\MySql.Data.dll
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\MySql.Web.dll
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\Office.dll
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\Google.Protobuf.dll
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\BouncyCastle.Crypto.dll
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\stdole.dll
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\MySql.Data.xml
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\MySql.Web.xml
+D:\STL\Dentist\SPApplication\SPApplication\bin\Debug\Office.xml
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.csprojAssemblyReference.cache
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Treatment.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Master.User.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.DoctorDashboard.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Report.SystemInfo.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.cache
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.CoreCompileInputs.cache
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.CopyComplete
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+D:\STL\Dentist\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\STL\Dentist\2012\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\STL\Dentist\2012\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\STL\Dentist\2012\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\STL\Dentist\2012\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\STL\Dentist\2012\SPApplication\SPApplication\bin\Debug\Office.dll
+D:\STL\Dentist\2012\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\STL\Dentist\2012\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+D:\STL\Dentist\2012\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\STL\Dentist\2012\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\STL\Dentist\2012\SPApplication\SPApplication\bin\Debug\Office.xml
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.csprojResolveAssemblyReference.cache
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Treatment.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Master.User.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.DoctorDashboard.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Report.SystemInfo.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\STL\Dentist\2012\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+H:\SAA\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+H:\SAA\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+H:\SAA\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Office.dll
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\bin\Debug\Office.xml
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.csprojResolveAssemblyReference.cache
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicInfo.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.User.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.DoctorDashboard.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.XRay.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.SystemInfo.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\bin\Debug\Office.dll
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.xml
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\bin\Debug\Office.xml
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.csprojResolveAssemblyReference.cache
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicInfo.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.User.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.DoctorDashboard.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.XRay.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.SystemInfo.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.dll
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\bin\Debug\Office.dll
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\bin\Debug\Microsoft.Vbe.Interop.dll
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\bin\Debug\Microsoft.Office.Interop.Excel.xml
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\bin\Debug\Office.xml
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicInfo.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Master.User.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.DoctorDashboard.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.XRay.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.csprojResolveAssemblyReference.cache
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Payment.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Report.PatientPaymentReport.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.EmailCredentials.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+E:\Projects\IPD\New\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+E:\Projects\IPD\New\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+E:\Projects\IPD\New\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+E:\Projects\IPD\New\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+E:\Projects\IPD\New\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.csprojResolveAssemblyReference.cache
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.EmailCredentials.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicInfo.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Master.User.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Payment.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.XRay.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Report.PatientPaymentReport.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Admission.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Registration.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.OPD_Registration.resources
+E:\Projects\IPD\New\SPApplication\SPApplication\obj\Debug\SEApplication.IPD_CurrentMedications.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.csprojResolveAssemblyReference.cache
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.EmailCredentials.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SEApplication.IPD_CurrentMedications.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Admission.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Registration.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicInfo.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Master.User.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.OPD_Registration.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Payment.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.XRay.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Report.PatientPaymentReport.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.csprojResolveAssemblyReference.cache
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.EmailCredentials.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SEApplication.IPD_CurrentMedications.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Admission.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Registration.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicInfo.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Master.User.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.OPD_Registration.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Payment.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.XRay.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Report.PatientPaymentReport.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\bin\Debug\SPApplication.exe.config
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.exe
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.pdb
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\bin\Debug\SPApplication.exe
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\bin\Debug\SPApplication.pdb
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\bin\Debug\Renci.SshNet.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.csprojResolveAssemblyReference.cache
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Authentication.EmailCredentials.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SEApplication.IPD_CurrentMedications.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.IPD.IPD_Admission.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.IPD.IPD_Registration.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Master.ClinicInfo.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Master.User.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.OPD.OPD_Registration.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.OPD.Payment.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.OPD.XRay.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Report.FeePendingReport.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Report.PatientPaymentReport.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Report.FeeCollectionReport.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.OPD.MenstrualHistory.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.Master.MenstrualHistoryMaster.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.OPD.ObstetricHistory.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.OPD.PhysicalExamination.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.OPD.PatientHistory.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.IPD.IPD_MDDGO.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\SPApplication\obj\Debug\SPApplication.IPD.FollowUp.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\bin\Debug\Renci.SshNet.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.csprojResolveAssemblyReference.cache
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.EmailCredentials.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.FollowUp.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SEApplication.IPD_CurrentMedications.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Admission.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Registration.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicInfo.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Master.MenstrualHistoryMaster.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Master.User.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.MenstrualHistory.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.ObstetricHistory.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.OPD_Registration.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientHistory.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Payment.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.XRay.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.Cache
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Master.PreviousHistory.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Master.RemarksMaster.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.IPD_Followup.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ProcedureMaster.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Investigation.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Discharge.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.Prescription.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Report.OPDIPDBillsReport.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Report.OPDPatientReport.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Report.OPDIPDPatientBillsAndPaymentReport.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Report.PatientRegisterReport.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.Report.OPDIPDBillsReport1.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.OPDNew.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PrescriptionComman.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.Form1.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\bin\Debug\Google.Protobuf.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\bin\Debug\BouncyCastle.Crypto.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\bin\Debug\MySql.Data.xml
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\SPApplication\bin\Debug\MySql.Web.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\SPApplication.exe.config
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\SPApplication.exe
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\SPApplication.pdb
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\Google.Protobuf.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\MySql.Data.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.ChangePassword.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Authentication.EmailCredentials.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.LoginWindow.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Expenses.Expenses.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.FollowUp.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.Form1.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SEApplication.IPD_CurrentMedications.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Admission.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Discharge.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Investigation.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_Registration.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.Prescription.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.ListForms.DataBackup.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.AdviceMaster.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.BillParticulars.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ChiefComplaint.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicalDiagnosis.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ClinicInfo.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.MenstrualHistoryMaster.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Patient.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.ExpensesHead.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Investigation.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.PreviousHistory.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.ProcedureMaster.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.RemarksMaster.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.User.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Comman.Bill.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.MenstrualHistory.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.ObstetricHistory.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.OPDNew.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.OPD_Registration.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.History.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PatientHistory.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Payment.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.IPD_Followup.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.PrescriptionComman.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.XRay.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Report.OPDIPDBillsReport1.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Report.OPDPatientReport.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Report.OPDIPDPatientBillsAndPaymentReport.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Report.PatientRegisterReport.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Dashboard.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Master.Medicine.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.MenuSettings.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.Appointment.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Properties.Resources.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.ReportList.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Report.OPDIPDBillsReport.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ExpensesReport.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Report.ProfitLossReport.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Views.MasterView.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.Views.TransactionView.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.GenerateResource.cache
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.exe
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.pdb
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\K4os.Compression.LZ4.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\K4os.Hash.xxHash.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\MySql.Data.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.IO.Pipelines.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.Memory.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.Numerics.Vectors.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\Google.Protobuf.pdb
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\Google.Protobuf.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\K4os.Compression.LZ4.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\K4os.Hash.xxHash.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.IO.Pipelines.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.Memory.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.Numerics.Vectors.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.OPD.TestAddition.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\BouncyCastle.Crypto.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.Buffers.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\stdole.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\BusinessLayerUtility.dll.config
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\BouncyCastle.Crypto.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\bin\Debug\System.Buffers.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.AssemblyReference.cache
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.csproj.CoreCompileInputs.cache
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplic.5A27C5AB.Up2Date
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPDNew.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\SPApplication\obj\Debug\SPApplication.IPD.IPD_History.resources

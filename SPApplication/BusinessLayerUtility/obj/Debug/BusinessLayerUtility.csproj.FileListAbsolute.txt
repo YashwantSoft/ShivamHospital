@@ -1,0 +1,219 @@
+D:\MDApps\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\MDApps\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\MDApps\SPApplication\BusinessLayerUtility\obj\Debug\ResolveAssemblyReference.cache
+D:\MDApps\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\MDApps\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\Yashwant\Projects\MDApps\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\Yashwant\Projects\MDApps\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\Yashwant\Projects\MDApps\SPApplication\BusinessLayerUtility\obj\Debug\ResolveAssemblyReference.cache
+D:\Yashwant\Projects\MDApps\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\Yashwant\Projects\MDApps\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\Yashwant\Projects\Surya Hospital\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\Yashwant\Projects\Surya Hospital\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\Yashwant\Projects\Surya Hospital\SPApplication\BusinessLayerUtility\obj\Debug\ResolveAssemblyReference.cache
+D:\Yashwant\Projects\Surya Hospital\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\Yashwant\Projects\Surya Hospital\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.Entity.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Web.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\NuGet.Core.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\Google.Protobuf.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\Renci.SshNet.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\BouncyCastle.Crypto.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.xml
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.xml
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.xml
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.xml
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Web.xml
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.CoreCompileInputs.cache
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.CopyComplete
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\STL\bitbucket_laxmi_clinic\ClinicPro\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.Entity.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Web.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\NuGet.Core.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\Google.Protobuf.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\Renci.SshNet.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\BouncyCastle.Crypto.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.xml
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.xml
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.xml
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.xml
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Web.xml
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.CoreCompileInputs.cache
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.CopyComplete
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\STL\Dentist\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csprojAssemblyReference.cache
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.Entity.dll
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.dll
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.dll
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.dll
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\bin\Debug\Renci.SshNet.dll
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.xml
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.xml
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.xml
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csprojResolveAssemblyReference.cache
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\STL\Dentist\2012\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.dll
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.dll
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.dll
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\Renci.SshNet.dll
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.xml
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.xml
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.xml
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\STL\bitbucket_Dental\clinicpro\ClinicPro\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csprojResolveAssemblyReference.cache
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.dll
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.dll
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.dll
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\Renci.SshNet.dll
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.xml
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.xml
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.xml
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csprojResolveAssemblyReference.cache
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+I:\Projects Company\5. SoftTestLab\ClinicPro Softwares\Dental Clinic\Miss Dentist\ClinicPro\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.dll
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.dll
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.dll
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\bin\Debug\Renci.SshNet.dll
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.xml
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.xml
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.xml
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.BusinessResources.resources
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.GenerateResource.Cache
+D:\Projects\Ekdant\MySql Projects\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csprojResolveAssemblyReference.cache
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.dll
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.dll
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.dll
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\bin\Debug\Renci.SshNet.dll
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.xml
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.xml
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.xml
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.BusinessResources.resources
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.GenerateResource.Cache
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+E:\Projects\IPD\New\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.Entity.dll
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.Entity.dll
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.dll
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.dll
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.dll
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\bin\Debug\Renci.SshNet.dll
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.xml
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.xml
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.xml
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csprojResolveAssemblyReference.cache
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.BusinessResources.resources
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.GenerateResource.Cache
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Clinic Pro OPD IPD\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.Entity.dll
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.dll
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.dll
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.dll
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\bin\Debug\Renci.SshNet.dll
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.xml
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.xml
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.xml
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csprojResolveAssemblyReference.cache
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.BusinessResources.resources
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.GenerateResource.Cache
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Shree Saraswati Hospital Karad\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\bin\Debug\MySql.Data.Entity.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\bin\Debug\Renci.SshNet.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.xml
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.xml
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.xml
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.BusinessResources.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.GenerateResource.Cache
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication_OPD_IPD\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csprojResolveAssemblyReference.cache
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.BusinessResources.resources
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.GenerateResource.Cache
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\bin\Debug\Renci.SshNet.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.EntityFramework.xml
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.xml
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\bin\Debug\MySQL.Data.EntityFrameworkCore.Design.xml
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csprojResolveAssemblyReference.cache
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\bin\Debug\Google.Protobuf.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\bin\Debug\BouncyCastle.Crypto.dll
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.xml
+D:\BitBucketProjects\Saraswati Nursing Home\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Web.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\Google.Protobuf.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.BusinessResources.resources
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.GenerateResource.cache
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.pdb
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\BusinessLayerUtility.dll.config
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\K4os.Compression.LZ4.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\K4os.Hash.xxHash.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\MySql.Data.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.IO.Pipelines.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.Memory.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.Numerics.Vectors.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\Google.Protobuf.pdb
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\Google.Protobuf.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\K4os.Compression.LZ4.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\K4os.Hash.xxHash.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.IO.Pipelines.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.Memory.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.Numerics.Vectors.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\BouncyCastle.Crypto.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\NuGet.Core.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.Buffers.dll
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\BouncyCastle.Crypto.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\bin\Debug\System.Buffers.xml
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.AssemblyReference.cache
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\obj\Debug\BusinessLayerUtility.csproj.CoreCompileInputs.cache
+D:\BitBucketProjects\Shivam Hospital\SPApplication\BusinessLayerUtility\obj\Debug\Business.14C7491D.Up2Date
